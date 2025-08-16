@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,"Due to prolonged insecurity concerns, some parts of states, including Borno state, were not sampled",MICS 2021,SP_DYN_MRBF15,566,F,Y20T24,PT,2025-03-24T00:00:00,2021,12.3
+2021,A,0,"Due to prolonged insecurity concerns, some parts of states, including Borno state, were not sampled",MICS 2021,SP_DYN_MRBF18,566,F,Y20T24,PT,2025-03-24T00:00:00,2021,30.3

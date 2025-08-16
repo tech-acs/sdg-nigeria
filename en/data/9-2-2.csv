@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,9.81
+2011,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,6.46
+2013,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,7.89
+2019,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,10.74
+2022,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,14.14
+2023,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,12.88
+2022,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF_19ICLS,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,14.96
+2023,A,0,"LFS - Unemployment, Under-employment Watch",SL_TLF_MANF_19ICLS,566,ISIC4_C,PT,2025-02-27T00:00:00,2023,Repository: ILO-STATISTICS - Micro data processing,13.41

@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,"Proportion of urban population living in inadequate housing (net monthly expenditure on housing exceeding 30% of the total monthly income of the household) (%). The housing cost overburden rate is the percentage of the population living in households where the total housing costs ('net' of housing allowances) represent more than 30 % of disposable income ('net' of housing allowances). Designation and data provided by the country and compiled by UNHabitat. The designations employed do not imply the expression of any opinion whatsoever on the part of the Secretariat of the United Nations concerning the legal status of any country, territory, city or area; or of its authorities, or concerning the delimitation of its frontiers or boundaries.",Central Bank of Nigeria,EN_LND_INDQTHSNG,566,None,PT,2025-07-11T00:00:00,2021,89.0
+2000,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,74.10729
+2002,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,71.59477
+2004,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,69.08224
+2006,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,66.56972
+2008,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,64.0572
+2010,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,61.54467
+2012,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,59.03215
+2014,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,56.51963
+2016,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,54.00711
+2018,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,51.49458
+2020,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,48.98206
+2021,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,56.0
+2022,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,566,U,PT,2025-06-25T00:00:00,2022,48.49726

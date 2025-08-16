@@ -1,0 +1,43 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,2.80959
+2011,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,6.39507
+2012,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,6.38799
+2013,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,6.58092
+2014,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,5.5089
+2015,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,0.8727
+2016,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,0.05773
+2017,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,0.94195
+2018,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,2.28934
+2019,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,1.82727
+2020,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,0.36813
+2021,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,5.11602
+2022,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,20.39237
+2023,A,9,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_CD,566,USD,2025-03-21T00:00:00,2023,5.90599
+2010,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.70697
+2011,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,1.53418
+2012,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,1.4696
+2013,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,1.43649
+2014,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,1.13112
+2015,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.17456
+2016,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.01174
+2017,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.18997
+2018,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.45301
+2019,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.35376
+2020,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.07257
+2021,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,0.97308
+2022,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,3.75652
+2023,A,0,"IEA fossil fuel subsidies database, OECD.Stat- Inventory of Support Measures for Fossil Fuels and IMF Energy Subsidies Template (pre-tax calculations)",ER_FFS_CMPT_GDP,566,PT,2025-03-21T00:00:00,2023,1.0577
+2010,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,17.45597
+2011,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,38.64937
+2012,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,37.55965
+2013,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,37.66421
+2014,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,30.71095
+2015,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,4.74306
+2016,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,0.306
+2017,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,4.86808
+2018,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,11.53973
+2019,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,8.98783
+2020,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,1.76708
+2021,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,23.9737
+2022,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,93.31134
+2023,A,0,UNEP / WESR,ER_FFS_CMPT_PC_CD,566,USD,2025-03-21T00:00:00,2023,26.38902

@@ -1,0 +1,41 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,CUST_BREAKDOWN_LB,Value
+2011,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,10.11
+2015,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,7.75
+2017,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,8.51
+2018,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,7.61
+2019,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,8.61
+2020,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,7.07
+2021,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,5.44
+2022,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,4.1
+2023,A,0,Third quarter of the specified year.,"World Development Indicators database, World Bank.",SI_RMT_COST,566,None,PT,2024-03-13T00:00:00,2023,,4.85
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,10.07
+2017,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,18.3
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,12.28
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,9.56
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,17.35
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,10.07
+2017,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,18.3
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,12.28
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,9.56
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,13.59
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,10.07
+2017,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,18.3
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,12.28
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,9.56
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_BC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,17.35
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,10.06926
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,12.28135
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,9.56004
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C204,PT,2024-03-13T00:00:00,2023,Benin,17.35026
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,10.06926
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,12.28135
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,9.56004
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C466,PT,2024-03-13T00:00:00,2023,Mali,13.58776
+2016,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,10.06926
+2018,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,12.28135
+2019,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,9.56004
+2020,A,0,NaN = Not Available,"Remittance Prices Worldwide database, World Bank.",SI_RMT_COST_SC,566,C768,PT,2024-03-13T00:00:00,2023,Togo,17.35026
+2017,A,0,NaN = Not Available,"World Development Indicators database, World Bank.",SI_RMT_COST_SND,566,None,PT,2024-02-29T00:00:00,2023,,18.3
+2018,A,0,NaN = Not Available,"World Development Indicators database, World Bank.",SI_RMT_COST_SND,566,None,PT,2024-02-29T00:00:00,2023,,12.28
+2019,A,0,NaN = Not Available,"World Development Indicators database, World Bank.",SI_RMT_COST_SND,566,None,PT,2024-02-29T00:00:00,2023,,9.56
+2020,A,0,NaN = Not Available,"World Development Indicators database, World Bank.",SI_RMT_COST_SND,566,None,PT,2024-02-29T00:00:00,2023,,16.1

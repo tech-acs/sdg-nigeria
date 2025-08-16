@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,22.53
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,24.77
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,18.87
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,16.88
+2015,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,18.53
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN10,566,PT,2024-12-03T00:00:00,2018,15.79
+2003,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,10.34
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,8.92
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,5.36
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,4.42
+2015,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,4.52
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Nigeria - General Household Panel Survey, Wave 4, 2018-2019",SH_XPD_EARN25,566,PT,2024-12-03T00:00:00,2018,4.09

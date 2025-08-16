@@ -1,0 +1,40 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2002,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,38.0
+2003,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,45.0
+2004,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,55.0
+2005,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,58.0
+2006,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,60.0
+2008,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,83.0
+2009,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,90.0
+2010,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,90.0
+2011,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,68.49
+2012,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,80.85
+2013,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,91.15
+2014,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,99.39
+2015,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,92.1
+2016,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,92.7
+2017,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,92.7
+2018,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,94.33
+2019,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,89.8
+2020,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,90.8
+2021,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,92.9
+2022,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,93.9
+2023,A,0,MTN.,Nigerian Communications Commission,IT_MOB_2GNTWK,566,PT,2025-03-06T00:00:00,2023,94.14
+2014,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,30.0
+2015,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,40.0
+2016,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,54.0
+2017,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,54.0
+2018,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,75.48
+2019,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,74.2
+2020,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,74.49
+2021,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,84.63
+2022,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,86.82
+2023,A,0,ITU estimate,Nigerian Communications Commission,IT_MOB_3GNTWK,566,PT,2025-03-06T00:00:00,2023,89.42
+2013,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,8.64
+2018,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,22.34
+2019,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,37.8
+2020,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,40.53
+2021,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,61.94
+2022,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,80.86
+2023,A,0,,Nigerian Communications Commission,IT_MOB_4GNTWK,566,PT,2025-03-06T00:00:00,2023,84.19
+2023,A,0,Data not available,Nigerian Communications Commission,IT_MOB_5GNTWK,566,PT,2025-03-08T00:00:00,2023,11.8

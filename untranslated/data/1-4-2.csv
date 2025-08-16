@@ -1,0 +1,20 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2013,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,None,PT,2024-11-07T00:00:00,2019,2.1
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,None,PT,2024-11-07T00:00:00,2019,9.19204
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,None,PT,2024-11-07T00:00:00,2019,7.16109
+2013,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,F,PT,2024-11-07T00:00:00,2019,16.2
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,F,PT,2024-11-07T00:00:00,2019,2.92329
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,F,PT,2024-11-07T00:00:00,2019,0.95975
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,M,PT,2024-11-07T00:00:00,2019,16.96852
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,566,M,PT,2024-11-07T00:00:00,2019,15.36656
+2013,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSEC,566,None,PT,2024-11-07T00:00:00,2019,74.1
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSEC,566,None,PT,2024-11-07T00:00:00,2019,67.28621
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSEC,566,F,PT,2024-11-07T00:00:00,2019,68.26691
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSEC,566,M,PT,2024-11-07T00:00:00,2019,65.9658
+2013,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,None,PT,2024-11-07T00:00:00,2019,74.1
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,None,PT,2024-11-07T00:00:00,2019,38.65168
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,None,PT,2024-11-07T00:00:00,2019,79.368
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,F,PT,2024-11-07T00:00:00,2019,18.8337
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,F,PT,2024-11-07T00:00:00,2019,80.89579
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,M,PT,2024-11-07T00:00:00,2019,63.23623
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,566,M,PT,2024-11-07T00:00:00,2019,77.34647

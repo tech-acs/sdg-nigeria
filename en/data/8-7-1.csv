@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2022,A,0,"NCFLS 2022, UNICEF and ILO calculations",SL_TLF_CHLDEA,566,None,Y5T17,PT,2025-07-11T00:00:00,2022,,28.1
+2022,A,0,"NCFLS 2022, UNICEF and ILO calculations",SL_TLF_CHLDEA,566,F,Y5T17,PT,2025-07-11T00:00:00,2022,,27.6
+2022,A,0,"NCFLS 2022, UNICEF and ILO calculations",SL_TLF_CHLDEA,566,M,Y5T17,PT,2025-07-11T00:00:00,2022,,28.7
+2021,A,0,"MICS 2021, UNICEF and ILO calculations",SL_TLF_CHLDEC,566,None,Y5T17,PT,2025-07-11T00:00:00,2021,"Due to prolonged insecurity concerns, some parts of states, including Borno state, were not sampled",31.5
+2021,A,0,"MICS 2021, UNICEF and ILO calculations",SL_TLF_CHLDEC,566,F,Y5T17,PT,2025-07-11T00:00:00,2021,"Due to prolonged insecurity concerns, some parts of states, including Borno state, were not sampled",30.0
+2021,A,0,"MICS 2021, UNICEF and ILO calculations",SL_TLF_CHLDEC,566,M,Y5T17,PT,2025-07-11T00:00:00,2021,"Due to prolonged insecurity concerns, some parts of states, including Borno state, were not sampled",33.0
